@@ -1,0 +1,72 @@
+{
+  "name": "govcode-index",
+  "version": "",
+  "description": "Dataset for the Federal Software Inventory",
+  "longDescription": "",
+  "status": "",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "CC0-1.0",
+        "URL": ""
+      }
+    ],
+    "usageType": [
+      "openSource"
+    ],
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/natalialuzuriaga/govcode-index",
+  "repositoryHost": "",
+  "repositoryVisibility": "public",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 40167,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [],
+  "categories": [],
+  "softwareType": "",
+  "languages": [
+    "Python"
+  ],
+  "maintenance": "",
+  "contractNumber": [],
+  "SBOM": "https://github.com/natalialuzuriaga/govcode-index/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [
+    {
+      "name": "GSA-SHARE-IT/govcode-index",
+      "URL": "https://github.com/GSA-SHARE-IT/govcode-index"
+    }
+  ],
+  "partners": [],
+  "date": {
+    "created": "2026-11-05T20:48:46Z",
+    "lastModified": "2026-11-10T23:53:07Z",
+    "metadataLastUpdated": "2026-12-01T14:39:26.037Z"
+  },
+  "tags": [],
+  "contact": {
+    "email": "",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/natalialuzuriaga/govcode-index/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "",
+  "userInput": false,
+  "fismaLevel": "",
+  "group": "",
+  "projects": [],
+  "systems": [],
+  "subsetInHealthcare": [],
+  "userType": [],
+  "maturityModelTier": 4
+}
