@@ -6,7 +6,7 @@
     },
     "date": {
         "created": "2022-01-18",
-        "lastModified": "2026-11-09"
+        "lastModified": "2026-12-18"
     },
     "description": "Zeek OPCUA Binary Parser - CISA ICSNPP",
     "downloadURL": "https://api.github.com/repos/cisagov/icsnpp-opcua-binary/downloads",

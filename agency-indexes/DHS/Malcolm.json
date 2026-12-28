@@ -6,12 +6,12 @@
     },
     "date": {
         "created": "2019-05-13",
-        "lastModified": "2026-12-15"
+        "lastModified": "2026-12-24"
     },
     "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
     "downloadURL": "https://api.github.com/repos/cisagov/Malcolm/downloads",
     "homepageURL": "https://github.com/cisagov/Malcolm",
-    "laborHours": 237265.1,
+    "laborHours": 252934.9,
     "languages": [
         "Python",
         "Shell",
@@ -19,6 +19,7 @@
         "Ruby",
         "JavaScript",
         "Dockerfile",
+        "TypeScript",
         "Zeek",
         "Lua",
         "HTML",

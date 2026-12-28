@@ -6,7 +6,7 @@
     },
     "date": {
         "created": "2022-10-25",
-        "lastModified": "2026-10-29"
+        "lastModified": "2026-12-24"
     },
     "description": "The central brain of the Cyber Hygiene (CyHy) vulnerability scanner",
     "downloadURL": "https://api.github.com/repos/cisagov/cyhy-commander/downloads",

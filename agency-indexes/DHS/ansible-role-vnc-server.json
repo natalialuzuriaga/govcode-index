@@ -6,7 +6,7 @@
     },
     "date": {
         "created": "2019-07-23",
-        "lastModified": "2026-06-16"
+        "lastModified": "2026-12-22"
     },
     "description": "An Ansible role for installing a VNC server",
     "downloadURL": "https://api.github.com/repos/cisagov/ansible-role-vnc-server/downloads",

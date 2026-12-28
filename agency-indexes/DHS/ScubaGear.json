@@ -6,12 +6,12 @@
     },
     "date": {
         "created": "2022-07-21",
-        "lastModified": "2026-12-17"
+        "lastModified": "2026-12-24"
     },
     "description": "Automation to assess the state of your M365 tenant against CISA's baselines",
     "downloadURL": "https://api.github.com/repos/cisagov/ScubaGear/downloads",
     "homepageURL": "https://github.com/cisagov/ScubaGear",
-    "laborHours": 199844.2,
+    "laborHours": 199969.0,
     "languages": [
         "PowerShell",
         "HTML",

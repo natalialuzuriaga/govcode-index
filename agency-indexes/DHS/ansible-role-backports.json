@@ -6,7 +6,7 @@
     },
     "date": {
         "created": "2020-12-03",
-        "lastModified": "2026-06-04"
+        "lastModified": "2026-12-22"
     },
     "description": "An Ansible role for adding the backports package repository to Debian.",
     "downloadURL": "https://api.github.com/repos/cisagov/ansible-role-backports/downloads",

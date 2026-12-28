@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "next_number": 497,
+    "next_number": 499,
     "records": {
         "pshtt.json": {
             "name": "pshtt",
@@ -2481,6 +2481,16 @@
             "name": "Detection_Rules",
             "repositoryURL": "https://github.com/cisagov/Detection_Rules.git",
             "govcode_id": "2026-DHS-000496"
+        },
+        "cyhy-enrollment.json": {
+            "name": "cyhy-enrollment",
+            "repositoryURL": "https://github.com/cisagov/cyhy-enrollment.git",
+            "govcode_id": "2026-DHS-000497"
+        },
+        "cyhy-eks-tf-root.json": {
+            "name": "cyhy-eks-tf-root",
+            "repositoryURL": "https://github.com/cisagov/cyhy-eks-tf-root.git",
+            "govcode_id": "2026-DHS-000498"
         }
     },
     "pending": {}

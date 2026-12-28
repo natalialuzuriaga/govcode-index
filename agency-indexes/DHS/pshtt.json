@@ -6,12 +6,12 @@
     },
     "date": {
         "created": "2016-07-05",
-        "lastModified": "2026-10-30"
+        "lastModified": "2026-12-22"
     },
     "description": "Scan domains and return data based on HTTPS best practices",
     "downloadURL": "https://api.github.com/repos/cisagov/pshtt/downloads",
     "homepageURL": "https://github.com/cisagov/pshtt",
-    "laborHours": 2008.5,
+    "laborHours": 2037.2,
     "languages": [
         "Python",
         "Shell"

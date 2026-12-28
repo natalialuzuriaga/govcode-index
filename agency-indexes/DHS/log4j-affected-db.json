@@ -6,7 +6,7 @@
     },
     "date": {
         "created": "2021-12-13",
-        "lastModified": "2026-10-26"
+        "lastModified": "2026-12-21"
     },
     "description": "A community sourced list of log4j-affected software",
     "downloadURL": "https://api.github.com/repos/cisagov/log4j-affected-db/downloads",
